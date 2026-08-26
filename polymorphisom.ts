@@ -1,4 +1,10 @@
-console.log("web developer")
+// example 1 
+/* 
+    Uses JavaScript's invisible default constructor constructor() {}.
+    Encapsulates fixed behavior / logic (console.log(...)).
+    No unique data. new Student() takes no parameters.
+    Every Student is identical; every Developer is identical.
+*/
 class Person {
     getSleep(){
         console.log('I am a Normal happy person')
@@ -28,7 +34,14 @@ const person3 = new NextLevelDeveloper ()
 getSleepingHours(person3)
 
 
-// 
+// exaple 2 
+/*
+    Uses an explicit parameterized constructor to assign values to properties.
+    Encapsulates dynamic data + calculations based on that data.
+    Unique data per instance. Each Circle can have a different radius; each Rectangle can have different dimensions.
+    new Circle(10) requires inputs to set up the object.
+*/
+
 class Shape {
     getArea (): number{
         return 0;
